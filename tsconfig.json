@@ -4,6 +4,8 @@
 		"exactOptionalPropertyTypes": true
 	},
 	"include": [
-		"source"
+		"source",
+		"test",
+		"scripts"
 	]
 }
